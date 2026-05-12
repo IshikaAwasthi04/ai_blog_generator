@@ -1,0 +1,90 @@
+.dashboard {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: #1e1e2f;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.history p {
+  background: #2e2e4d;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  padding: 20px;
+  background: #667eea;
+  color: white;
+  text-align: center;
+}
+
+/* Center */
+.center {
+ 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin:10px;
+  flex:1;
+}
+
+.center h2 {
+  font-size: 28px;
+  color: #444;
+}
+
+/* Input Box */
+.inputBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+    margin-top: 10px;
+  
+  padding: 10px;
+  border-top: 1px solid #ccc;
+}
+
+.inputBox input {
+  width:400px;
+  height:25px;
+  padding: 10px;
+  font-size: 16px;
+  border:2px solid #ccc;
+  border-radius: 8px;
+  outline:none;
+  margin-bottom: 20px;
+}
+
+.inputBox button {
+
+  height:45px;
+  padding: 0 20px;
+  margin-left:10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
